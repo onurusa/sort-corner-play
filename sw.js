@@ -1,5 +1,5 @@
 const CACHE = 'sort-corner';
-const BUILD = ["./", "index.html", "play.43435979a412.html", "index.0947f9581dea.pck", "engine.205b017ab813.js", "engine.205b017ab813.wasm", "engine.205b017ab813.audio.worklet.js", "engine.205b017ab813.audio.position.worklet.js"];
+const BUILD = ["./", "index.html", "play.18b726d24ec0.html", "index.1e2b4b5a3cff.pck", "engine.205b017ab813.js", "engine.205b017ab813.wasm", "engine.205b017ab813.audio.worklet.js", "engine.205b017ab813.audio.position.worklet.js"];
 self.addEventListener('install', (e) => {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(BUILD)));
